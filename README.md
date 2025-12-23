@@ -13,6 +13,33 @@ This repository is intended for users who wish to **reproduce** the model traini
 
 **Zenodo Archive:** 
 
+## Dataset 
+
+For those who wish to use the datasets provided in this repository for their own modeling or analysis, we recommend either splitting the data using a Leave-Catalyst-Out (LOCO) strategy based on ligand identity (ligand_1_cas) or using a 5 x 2 repeated grouped cross-validation approach, where the grouping is done by ligand identity. This ensures that the model is evaluated on its ability to generalize to unseen catalysts. The experimental dataset acts as an extrapolative test set, collected in house to avoid patterns and biases present in the literature data. Optimized catalysts and their conformers can be found in the `data/xyz/` directory.
+
+Unactivated Olefin Datasets (butene, hexene, etc): `data/HF-Literature.tsv` and `data/HF-Experimental.tsv`
+
+Activated Olefin Datasets (allyl cyanide and styrene): `data/HF-Allyl-Cyanide.tsv` and `data/HF-Styrene.tsv`
+
+If you use these datasets, please cite the original publication:
+
+```
+add citation later
+```
+
+# Repository Structure
+
+- `data/`: Contains datasets in TSV format and optimized catalyst geometries in XYZ format.
+- `model-training/`: Contains Jupyter notebooks and scripts used for training the models presented in the paper, including control experiments.
+    - `active-learning/`: Notebooks and scripts related to active learning experiments used in the new ligand generation case study.
+    - `allyl-cyanide/`: Notebooks and scripts specific to modeling hydroformylation of allyl cyanide.
+    - `butene`: Models and experiments related to modeling hydroformylation of unactivated olefins.
+    - `butene-5x2/`: Models and experiments for 5x2 repeated grouped cross-validation experiments on the unactivated olefin datasets.
+    - `control-experiments/`: Notebooks and scripts for various control experiments, including random baseline models and Y-shuffled models.
+    - `styrene/`: Notebooks and scripts specific to modeling hydroformylation of styrene.
+- `README.md`: This file, providing an overview of the repository and installation instructions.
+- `pyproject.toml` and `uv.toml`: Configuration files for managing dependencies using `uv`.
+
 ## Installation
 
 This repository uses [uv](https://github.com/astral-sh/uv) to manage and install the dependencies.
