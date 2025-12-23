@@ -15,7 +15,7 @@ This repository contains a collection of Python scripts, Jupyter notebooks, data
 
 ## Dataset 
 
-For those who wish to use the datasets provided in this repository for their own modeling or analysis, we recommend either splitting the data using a Leave-One-Catalyst-Out (LOCO) strategy based on ligand identity (ligand_1_cas) or using a 5 x 2 repeated grouped cross-validation approach, where the grouping is done by ligand identity. This ensures that the model is evaluated on its ability to generalize to unseen catalysts. The experimental dataset acts as an extrapolative test set, collected in house to avoid patterns and biases present in the literature data. Optimized catalysts and their conformers can be found in the `data/xyz/` directory.
+For those who wish to use the datasets provided in this repository for their own modeling or analysis, we recommend either splitting the data using a Leave-One-Catalyst-Out (LOCO) strategy based on ligand identity (ligand_1_cas) or using a 5 x 2 repeated grouped cross-validation approach (GroupKFold with shuffle), where the grouping is done by ligand identity (ligand_1_cas). This ensures that the model is evaluated on its ability to generalize to unseen catalysts. The experimental dataset acts as an extrapolative test set, collected in house to avoid patterns and biases present in the literature data. Optimized catalysts and their conformers can be found in the `data/xyz/` directory.
 
 - Unactivated Olefin Datasets (butene, hexene, etc): `data/HF-Literature.tsv` and `data/HF-Experimental.tsv`
 
