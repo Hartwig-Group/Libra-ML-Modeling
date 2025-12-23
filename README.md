@@ -33,7 +33,7 @@ add citation later
 - `model-training/`: Contains Jupyter notebooks and scripts used for training the models presented in the paper, including control experiments.
     - `active-learning/`: Notebooks and scripts related to active learning experiments used in the new ligand generation case study.
     - `allyl-cyanide/`: Notebooks and scripts specific to modeling hydroformylation of allyl cyanide.
-    - `butene`: Models and experiments related to modeling hydroformylation of unactivated olefins.
+    - `butene/`: Models and experiments related to modeling hydroformylation of unactivated olefins.
     - `butene-5x2/`: Models and experiments for 5x2 repeated grouped cross-validation experiments on the unactivated olefin datasets.
     - `control-experiments/`: Notebooks and scripts for various control experiments, including random baseline models and Y-shuffled models.
     - `styrene/`: Notebooks and scripts specific to modeling hydroformylation of styrene.
