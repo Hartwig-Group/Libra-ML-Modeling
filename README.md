@@ -6,12 +6,12 @@ This repository contains a collection of Python scripts, Jupyter notebooks, data
 
 **Paper DOI:** 
 
-> [!NOTE] 
-> This repository is intended for users who wish to **reproduce** the model training presented in the paper. If you just want to use the trained models to predict selectivity or generate catalyst geometries, please refer to the main [Libra-ML repository](https://github.com/Hartwig-Group/Libra-ML)!
-
 **Main Libra-ML Repository/Package:** [https://github.com/Hartwig-Group/Libra-ML](https://github.com/Hartwig-Group/Libra-ML)
 
 **Zenodo Archive:** 
+
+> [!NOTE] 
+> This repository is intended for users who wish to **reproduce** the model training presented in the paper. If you just want to use the trained models to predict selectivity or generate catalyst geometries, please refer to the main [Libra-ML repository](https://github.com/Hartwig-Group/Libra-ML)!
 
 ## Dataset 
 
