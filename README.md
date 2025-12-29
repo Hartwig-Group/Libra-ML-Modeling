@@ -30,6 +30,10 @@ add citation later
 # Repository Structure
 
 - `data/`: Contains datasets in TSV format and optimized catalyst geometries in XYZ format.
+    - `xyz/`: Contains optimized catalyst geometries and their conformers in XYZ format.
+        - `allyl-cyanide/`: Optimized catalyst geometries for the allyl cyanide dataset.
+        - `butene/`: Optimized catalyst geometries for the unactivated olefin dataset.
+        - `styrene/`: Optimized catalyst geometries for the styrene dataset.
 - `model-training/`: Contains Jupyter notebooks and scripts used for training the models presented in the paper, including control experiments.
     - `active-learning/`: Notebooks and scripts related to active learning experiments used in the new ligand generation case study.
     - `allyl-cyanide/`: Notebooks and scripts specific to modeling hydroformylation of allyl cyanide.
