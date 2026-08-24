@@ -4,11 +4,9 @@
 
 This repository contains a collection of Python scripts, Jupyter notebooks, datasets, and XYZ files that were used to train the models for the paper "A 3D, Structure-Based, Deep Learning Approach for Predicting the Regioselectivity of Transition-Metal Catalysis" by Hadler et al. 
 
-**Paper DOI:** 
+**Paper DOI:** https://doi.org/10.1021/jacs.6c11602
 
 **Main Libra-ML Repository/Package:** [https://github.com/Hartwig-Group/Libra-ML](https://github.com/Hartwig-Group/Libra-ML)
-
-**Zenodo Archive:** 
 
 > [!NOTE] 
 > This repository is intended for users who wish to **reproduce** the model training presented in the paper. If you just want to use the trained models to predict selectivity or generate catalyst geometries, please refer to the main [Libra-ML repository](https://github.com/Hartwig-Group/Libra-ML)!
@@ -20,12 +18,6 @@ For those who wish to use the datasets provided in this repository for their own
 - Unactivated Olefin Datasets (butene, hexene, etc): `data/HF-Literature.tsv` and `data/HF-Experimental.tsv`
 
 - Activated Olefin Datasets (allyl cyanide and styrene): `data/HF-Allyl-Cyanide.tsv` and `data/HF-Styrene.tsv`
-
-If you use these datasets, please cite the original publication:
-
-```
-add citation later
-```
 
 # Repository Structure
 
